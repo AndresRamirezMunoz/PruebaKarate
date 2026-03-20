@@ -1,0 +1,9 @@
+Conculsiones:
+- El proyecto facilia la adicion de nuevos casos prueba y a su vez contempla ejemplos claros.
+- Los reportes generados en la carpeta target son visualmente mas comodos y claros.
+- El proyecto evalua los casos que generan codigos y mensajes manejables.
+
+Mejoras:
+- Se identifico que hay datos null que rompen el sistema (500).
+- Se indetifico que al momento de crear un usuario la respuesta no es clara.
+- Se indetifico que para el login se usa el mismo mensaje si falta algunos de los parametros.
