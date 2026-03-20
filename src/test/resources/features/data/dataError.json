@@ -1,0 +1,20 @@
+[
+  {
+    "caso": "Usuario duplicado",
+    "user": "andres@test.com",
+    "pass": "pass1234",
+    "errorEsperado": "This user already exist."
+  },
+  {
+    "caso": "Usuario sin username",
+    "user": null,
+    "pass": "pass1234",
+    "errorEsperado": "Bad parameter, missing username or password"
+  },
+  {
+    "caso": "Usuario sin password",
+    "user": "andres@test.com",
+    "pass": null,
+    "errorEsperado": "Bad parameter, missing username or password"
+  }
+]
