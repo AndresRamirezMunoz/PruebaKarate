@@ -49,13 +49,3 @@ Al ejecutar `test`, Karate genera reportes en:
 - `target/cucumber-html-reports/`
 
 Abre `build/karate-reports/karate-summary.html` para ver el resumen.
-
-## Tips
-
-- Si quieres filtrar por feature:
-
-```bash
-gradlew.bat test -Dkarate.options="classpath:features/mi-feature.feature"
-```
-
-- Para ejecutar localmente con un profile/archivo config, añade en tu `karate-config.js` la lógica con `karate.env`.
