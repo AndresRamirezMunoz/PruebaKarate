@@ -44,8 +44,5 @@ gradlew.bat test -Dkarate.options="--tags @Regression"
 ## Reportes generados
 
 Al ejecutar `test`, Karate genera reportes en:
-- `build/karate-reports/`
-- `build/reports/tests/test/`
 - `target/cucumber-html-reports/`
 
-Abre `build/karate-reports/karate-summary.html` para ver el resumen.
